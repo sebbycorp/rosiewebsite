@@ -1,7 +1,8 @@
 ---
 title: "Menopause care"
 layout: "menopause"
-description: "Menopause and perimenopause care is coming soon to ThriveCare. Virtual care for adults in Ontario."
+seo_title: "Menopause Care in Ontario (Coming Soon) | ThriveCare"
+description: "Menopause and perimenopause care is coming soon to ThriveCare. Virtual Nurse Practitioner care for adults in Ontario."
 intro: "Supportive, evidence-based care for perimenopause and menopause is on the way. It isn't available yet."
 ---
 

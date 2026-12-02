@@ -1,6 +1,6 @@
 ---
 title: "ThriveCare"
-description: "Personalized, evidence-based medical weight management and weight loss care for adults in Ontario, delivered virtually by a nurse practitioner."
+description: "Virtual medical weight management for adults in Ontario, from a Nurse Practitioner based in Halton Region. Personalized, evidence-based care."
 
 hero:
   eyebrow: "Medical weight management"

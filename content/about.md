@@ -1,7 +1,8 @@
 ---
 title: "About ThriveCare"
 layout: "about"
-description: "Meet Rosemary (Rosie) Ilnisky, MScN, NP, the Nurse Practitioner behind ThriveCare's virtual medical weight management care in Ontario."
+seo_title: "Rosie Ilnisky, Nurse Practitioner in Halton Region | ThriveCare"
+description: "Meet Rosemary (Rosie) Ilnisky, MScN, NP, a Nurse Practitioner based in Halton Region offering virtual medical weight management care across Ontario."
 intro: "People-first, medically guided weight management care."
 
 # ------------------------------------------------------------------

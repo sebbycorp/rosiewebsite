@@ -1,0 +1,125 @@
+{{- /* JSON-LD for search engines and answer engines. */ -}}
+{{- $instagram := printf "https://www.instagram.com/%s/" site.Params.instagram -}}
+{{- $booking := site.Params.bookingURL -}}
+{{- $home := site.Home.Permalink -}}
+{{- $about := site.GetPage "/about" -}}
+{{- $founder := cond (ne $about nil) $about.Params.founder dict -}}
+{{- $businessID := printf "%s#business" $home -}}
+{{- $personID := printf "%sabout/#rosie" $home -}}
+{{- $logo := "images/logo.svg" | absURL -}}
+{{- $og := (site.Params.ogImage | default "images/og-image.png") | absURL -}}
+{{- $photo := "" -}}
+{{- with $founder.photo }}{{ $photo = . | absURL }}{{ end -}}
+
+{{- $reserve := dict
+  "@type" "ReserveAction"
+  "name" "Book a consultation"
+  "target" (dict
+    "@type" "EntryPoint"
+    "urlTemplate" $booking
+    "actionPlatform" (slice "https://schema.org/DesktopWebPlatform" "https://schema.org/MobileWebPlatform")
+  )
+-}}
+
+{{- $area := dict "@type" "AdministrativeArea" "name" "Ontario" -}}
+{{- $address := dict "@type" "PostalAddress" "addressLocality" "Halton Region" "addressRegion" "Ontario" "addressCountry" "CA" -}}
+
+{{- $business := dict
+  "@type" "MedicalBusiness"
+  "@id" $businessID
+  "name" site.Title
+  "url" $home
+  "email" site.Params.email
+  "description" site.Params.description
+  "logo" $logo
+  "image" $og
+  "areaServed" $area
+  "address" $address
+  "currenciesAccepted" "CAD"
+  "sameAs" (slice $instagram)
+  "founder" (dict "@id" $personID)
+  "employee" (dict "@id" $personID)
+  "potentialAction" $reserve
+-}}
+
+{{- $alumni := dict "@type" "CollegeOrUniversity" "name" "McMaster University" -}}
+{{- $person := dict
+  "@type" "Person"
+  "@id" $personID
+  "name" "Rosemary (Rosie) Ilnisky"
+  "honorificSuffix" "MScN, NP"
+  "jobTitle" "Nurse Practitioner"
+  "alumniOf" $alumni
+  "worksFor" (dict "@id" $businessID)
+  "url" (cond (ne $about nil) $about.Permalink (printf "%sabout/" $home))
+  "sameAs" (slice $instagram)
+-}}
+{{- if $photo }}{{ $person = merge $person (dict "image" $photo) }}{{ end }}
+{{- with $founder.name }}{{ $person = merge $person (dict "alternateName" .) }}{{ end }}
+
+{{- $website := dict
+  "@type" "WebSite"
+  "@id" (printf "%s#website" $home)
+  "name" site.Title
+  "url" $home
+  "description" site.Params.description
+  "inLanguage" "en-CA"
+  "publisher" (dict "@id" $businessID)
+-}}
+
+{{- $graph := slice $website $business $person -}}
+
+{{- if and (not .IsHome) (ne .Kind "404") (not .Params.noindex) -}}
+  {{- $homeCrumb := dict
+    "@type" "ListItem"
+    "position" 1
+    "name" "Home"
+    "item" $home
+  -}}
+  {{- $pageCrumb := dict
+    "@type" "ListItem"
+    "position" 2
+    "name" .Title
+    "item" .Permalink
+  -}}
+  {{- $crumbs := dict
+    "@type" "BreadcrumbList"
+    "@id" (printf "%s#breadcrumb" .Permalink)
+    "itemListElement" (slice $homeCrumb $pageCrumb)
+  -}}
+  {{- $graph = $graph | append $crumbs -}}
+{{- end -}}
+
+{{- /* FAQPage: same questions and answers as the visible FAQ on this page. */ -}}
+{{- $faqItems := slice -}}
+{{- if .IsHome -}}
+  {{- $faqItems = hugo.Data.faq -}}
+{{- else if eq .Layout "how-it-works" -}}
+  {{- $faqItems = where hugo.Data.faq "process" true -}}
+{{- end -}}
+{{- if $faqItems -}}
+  {{- $entities := slice -}}
+  {{- range $faqItems }}
+    {{- $answer := .a | markdownify -}}
+    {{- $answer = $answer | replaceRE `href="(/[^"]*)"` "href=\"https://thrivecare.ca$1\"" -}}
+    {{- $answer = $answer | replaceRE `<a href="([^"]+)">([^<]+)</a>` "$2 ($1)" -}}
+    {{- $entities = $entities | append (dict
+      "@type" "Question"
+      "name" .q
+      "acceptedAnswer" (dict
+        "@type" "Answer"
+        "text" ($answer | plainify | htmlUnescape)
+      )
+    ) -}}
+  {{- end }}
+  {{- $faqPage := dict
+    "@type" "FAQPage"
+    "@id" (printf "%s#faq" .Permalink)
+    "mainEntity" $entities
+    "isPartOf" (dict "@id" (printf "%s#website" $home))
+  -}}
+  {{- $graph = $graph | append $faqPage -}}
+{{- end -}}
+
+{{- $schema := dict "@context" "https://schema.org" "@graph" $graph -}}
+<script type="application/ld+json">{{ $schema | jsonify | safeJS }}</script>

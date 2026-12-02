@@ -1,7 +1,8 @@
 ---
 title: "Personalized Medical Weight & Metabolic Care"
 layout: "how-it-works"
-description: "Personalized, evidence-based medical weight and metabolic care for adults in Ontario, delivered virtually by ThriveCare."
+seo_title: "Medical Weight Management in Ontario | Virtual NP Care | ThriveCare"
+description: "Virtual medical weight management from a Nurse Practitioner serving adults across Ontario. Personalized plans, medication when appropriate, and a free 15-minute meet and greet."
 subheading: "Your health deserves more than a prescription."
 intro:
   - "At ThriveCare, effective weight management starts with understanding the whole person—not simply the number on the scale."

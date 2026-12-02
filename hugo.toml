@@ -5,10 +5,11 @@ disableKinds = ["taxonomy", "term", "RSS"]
 title = "ThriveCare"
 theme = "thrivecare"
 enableRobotsTXT = true
+enableGitInfo = true
 
 [params]
-  description = "Personalized, evidence-based medical weight management and weight loss care for adults in Ontario, delivered virtually by a nurse practitioner."
-  tagline = "Medical Weight Management in Ontario"   # text tagline; menopause care is coming soon (the logo artwork is unchanged)
+  description = "Virtual medical weight management for adults in Ontario, from a Nurse Practitioner based in Halton Region. Personalized, evidence-based care."
+  tagline = "Virtual Medical Weight Management in Ontario"   # text tagline; menopause care is coming soon (the logo artwork is unchanged)
   # --- PLACEHOLDER CONTACT DETAILS: replace before launch ---
   email = "info@thrivecare.ca"
   emailNote = ""
@@ -19,6 +20,15 @@ enableRobotsTXT = true
   hours = ""   # leave empty to hide hours
   bookingURL = "https://thrivecareca.janeapp.com/"   # e.g. an online booking link; leave empty to send people to the Contact page
   disclaimer = "Information on this website is general in nature and is not medical advice. It does not replace an individual assessment by a qualified health care professional. If you have an urgent medical concern, call 911 or go to your nearest emergency department."
+  # Open Graph / social share image (1200×630) used when the site is shared or cited.
+  ogImage = "images/og-image.png"
+  ogImageAlt = "ThriveCare: virtual medical weight management in Ontario, from a Nurse Practitioner."
+  # Google Search Console ownership verification.
+  # After you add the property in Search Console, choose the HTML-tag method and paste
+  # only the content= value here (the long token, not the whole meta tag).
+  # The tag is added to every page only when this is set.
+  # Alternatively, place the HTML file Google gives you in the static/ folder and push.
+  googleSiteVerification = ""
 
 [menus]
   [[menus.main]]
