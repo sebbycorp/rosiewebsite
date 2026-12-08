@@ -1,6 +1,6 @@
 ---
 title: "ThriveCare"
-description: "Virtual medical weight management for adults in Ontario, from a Nurse Practitioner based in Halton Region. Personalized, evidence-based care."
+description: "Virtual medical weight management from a Nurse Practitioner based in Georgetown, Halton Region, serving adults across Ontario."
 
 hero:
   eyebrow: "Medical weight management"
@@ -8,7 +8,7 @@ hero:
   text: "Medical weight management designed around your body, your hormones and your life."
   primary_cta: "Book a consultation"
   secondary_cta: "How it works"
-  note: "Ontario-based · Virtual visits"
+  note: "Georgetown, Ontario · Virtual visits"
 
 values_heading: "The ThriveCare approach"
 # Photo: Artem Podrez (Pexels), free to use. Files in static/images/ (jpg + webp, 1400 and 800 wide).

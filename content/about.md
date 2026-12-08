@@ -1,8 +1,8 @@
 ---
 title: "About ThriveCare"
 layout: "about"
-seo_title: "Rosie Ilnisky, Nurse Practitioner in Halton Region | ThriveCare"
-description: "Meet Rosemary (Rosie) Ilnisky, MScN, NP, a Nurse Practitioner based in Halton Region offering virtual medical weight management care across Ontario."
+seo_title: "Rosie Ilnisky, Nurse Practitioner in Georgetown, Ontario | ThriveCare"
+description: "Meet Rosemary (Rosie) Ilnisky, MScN, NP, a Nurse Practitioner based in Georgetown, Halton Region offering virtual medical weight management care across Ontario."
 intro: "People-first, medically guided weight management care."
 
 # ------------------------------------------------------------------
@@ -18,7 +18,7 @@ founder:
   photo: "images/provider.jpg"
   photo_alt: "Portrait of Rosemary (Rosie) Ilnisky, nurse practitioner and founder of ThriveCare"
   bio: |
-    Rosie is a Nurse Practitioner with over 15 years of nursing experience, practising as a Registered Nurse since 2009 and as a Nurse Practitioner since 2019. A graduate of McMaster University, she is committed to providing compassionate care that supports lasting health and wellness. Rosie is based in Halton Region and provides virtual care to patients across Ontario.
+    Rosie is a Nurse Practitioner with over 15 years of nursing experience, practising as a Registered Nurse since 2009 and as a Nurse Practitioner since 2019. A graduate of McMaster University, she is committed to providing compassionate care that supports lasting health and wellness. Rosie is based in Georgetown, Halton Region, and provides virtual care to patients across Ontario.
 
     Rosie has extensive experience in primary care, chronic disease management, metabolic health, hormone health, and medical weight management. She has cared for patients with diabetes and a range of weight-related concerns, developing personalized treatment plans that may include prescription medications, nutrition, and lifestyle support. She also has experience providing individualized hormone therapy. As a former Certified Diabetes Educator, she brings a strong understanding of the connection between metabolic health and overall well-being, with a focus on practical, evidence-based strategies that help patients achieve meaningful and lasting results.
 
@@ -28,4 +28,4 @@ founder:
 
 ## Location
 
-ThriveCare is based in Halton Region, Ontario. All appointments are virtual, so you can attend from the comfort of home.
+ThriveCare is based in Georgetown, Halton Region, Ontario. All appointments are virtual, so you can attend from the comfort of home.

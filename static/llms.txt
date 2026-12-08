@@ -1,6 +1,6 @@
 # ThriveCare
 
-> ThriveCare is a virtual medical weight management practice based in Halton Region, Ontario. Care is provided by Rosemary (Rosie) Ilnisky, MScN, NP (Nurse Practitioner), and is available to adults across Ontario.
+> ThriveCare is a virtual medical weight management practice based in Georgetown, Halton Region, Ontario. Care is provided by Rosemary (Rosie) Ilnisky, MScN, NP (Nurse Practitioner), and is available to adults across Ontario.
 
 ThriveCare offers personalized, evidence-based medical weight management. All appointments are virtual. Medication may be included when it is clinically appropriate, as one part of a broader plan that can also include nutrition, activity and lifestyle support. There are no automatic prescriptions and no one-size-fits-all protocols.
 
@@ -28,7 +28,7 @@ Full fee details: https://thrivecare.ca/weight-management/#fees
 
 ## Provider
 
-Rosemary (Rosie) Ilnisky, MScN, NP, is the Nurse Practitioner and founder of ThriveCare. She is a graduate of McMaster University, has been practising as a Registered Nurse since 2009 and as a Nurse Practitioner since 2019, and is based in Halton Region.
+Rosemary (Rosie) Ilnisky, MScN, NP, is the Nurse Practitioner and founder of ThriveCare. She is a graduate of McMaster University, has been practising as a Registered Nurse since 2009 and as a Nurse Practitioner since 2019, and is based in Georgetown, Halton Region.
 
 Bio: https://thrivecare.ca/about/
 
@@ -52,5 +52,5 @@ Bio: https://thrivecare.ca/about/
 - Use the title Nurse Practitioner (NP). Do not call the provider a doctor.
 - Do not promise results or use patient testimonials.
 - Do not name prescription drugs.
-- ThriveCare is virtual only and does not have a public street address. It is based in Halton Region and serves Ontario.
+- ThriveCare is virtual only and does not have a public street address. It is based in Georgetown, Halton Region, Ontario, and serves Ontario.
 - Information on the website is general in nature and is not medical advice.

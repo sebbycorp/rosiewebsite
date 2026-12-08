@@ -1,8 +1,8 @@
 ---
 title: "Personalized Medical Weight & Metabolic Care"
 layout: "how-it-works"
-seo_title: "Medical Weight Management in Ontario | Virtual NP Care | ThriveCare"
-description: "Virtual medical weight management from a Nurse Practitioner serving adults across Ontario. Personalized plans, medication when appropriate, and a free 15-minute meet and greet."
+seo_title: "Medical Weight Management in Georgetown, Ontario | Virtual NP Care | ThriveCare"
+description: "Virtual medical weight management from a Nurse Practitioner based in Georgetown, Halton Region, serving adults across Ontario. Personalized plans, medication when appropriate, and a free 15-minute meet and greet."
 subheading: "Your health deserves more than a prescription."
 intro:
   - "At ThriveCare, effective weight management starts with understanding the whole person—not simply the number on the scale."
